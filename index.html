@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Simulador Mundial 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Simulador del Mundial 2026</h1>
+        <p>Ordena los grupos y genera las llaves de eliminación directa</p>
+    </header>
+
+    <main id="app-container">
+        <!-- Fase de Grupos -->
+        <section id="groups-section">
+            <h2>Fase de Grupos</h2>
+            <div class="groups-grid" id="groups-grid">
+                <!-- Los grupos se generarán dinámicamente con JS -->
+            </div>
+            <button id="btn-generate-bracket" onclick="processGroups()">Generar Dieciseisavos de Final</button>
+        </section>
+
+        <hr>
+
+        <!-- Fase de Eliminación Directa -->
+        <section id="bracket-section" class="hidden">
+            <h2>Ronda de Dieciseisavos (32 Equipos)</h2>
+            <div class="bracket-container" id="bracket-container">
+                <!-- Aquí se pintarán los cruces automáticamente -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
